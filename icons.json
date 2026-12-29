@@ -610,8 +610,5 @@
   {"name": "d100", "code": "eb71", "file": "d100.svg", "group": "Dice", "aliases": []},
   {"name": "advantage", "code": "eb72", "file": "advantage.svg", "group": "Dice", "aliases": []},
   {"name": "disadvantage", "code": "eb73", "file": "disadvantage.svg", "group": "Dice", "aliases": []},
-  {"name": "plate-armor", "code": "eb74", "file": "plate-armor.svg", "group": "Armor", "aliases": ["armor"]},
-  {"name": "chainmail", "code": "eb75", "file": "chainmail.svg", "group": "Armor", "aliases": []},
-  {"name": "ringmail", "code": "eb76", "file": "ringmail.svg", "group": "Armor", "aliases": []},
-  {"name": "scalemail", "code": "eb77", "file": "scalemail.svg", "group": "Armor", "aliases": []}
+  {"name": "plate-armor", "code": "eb74", "file": "plate-armor.svg", "group": "Armor", "aliases": ["armor"]}
 ]
