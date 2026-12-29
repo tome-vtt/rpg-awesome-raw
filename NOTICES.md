@@ -6,4 +6,6 @@ Retain the repository licence and notices. The upstream README identifies the fo
 
 The D4, D6, D8, D10, D12, D20 and D100 come from the local [Tabletop Gaming Icons](https://github.com/tome-vtt/tabletop-gaming-icons) collection. This local review converts their strokes to filled contours and keeps the original facet layout. The original SVGs remain in their own project.
 
+The 26 icons in the Fantasy group (U+EB75 through U+EB8E) come from the VTT Fantasy Icons prototype. This edition scales the selected SVGs to the shared icon box and converts their even-odd fills to font contours.
+
 See [OFL.txt](OFL.txt) for the font licence.
