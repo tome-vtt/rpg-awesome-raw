@@ -636,5 +636,17 @@
   {"name": "blinded", "code": "eb8b", "file": "blinded.svg", "group": "Fantasy", "aliases": []},
   {"name": "backpack", "code": "eb8c", "file": "backpack.svg", "group": "Fantasy", "aliases": []},
   {"name": "chest", "code": "eb8d", "file": "chest.svg", "group": "Fantasy", "aliases": []},
-  {"name": "ring", "code": "eb8e", "file": "ring.svg", "group": "Fantasy", "aliases": []}
+  {"name": "ring", "code": "eb8e", "file": "ring.svg", "group": "Fantasy", "aliases": []},
+  {"name": "camera", "code": "eb8f", "file": "camera.svg", "group": "Interface", "aliases": []},
+  {"name": "volume", "code": "eb90", "file": "volume.svg", "group": "Interface", "aliases": []},
+  {"name": "volume-off", "code": "eb91", "file": "volume-off.svg", "group": "Interface", "aliases": []},
+  {"name": "history", "code": "eb92", "file": "history.svg", "group": "Interface", "aliases": []},
+  {"name": "horse", "code": "eb93", "file": "horse.svg", "group": "Interface", "aliases": []},
+  {"name": "pf2-action", "code": "eb94", "file": "pf2-action.svg", "group": "Interface", "aliases": []},
+  {"name": "pf2-action-outline", "code": "eb95", "file": "pf2-action-outline.svg", "group": "Interface", "aliases": []},
+  {"name": "pf2-reaction", "code": "eb96", "file": "pf2-reaction.svg", "group": "Interface", "aliases": []},
+  {"name": "pf2-reaction-outline", "code": "eb97", "file": "pf2-reaction-outline.svg", "group": "Interface", "aliases": []},
+  {"name": "pencil", "code": "eb98", "file": "pencil.svg", "group": "Interface", "aliases": []},
+  {"name": "critical-hit", "code": "eb99", "file": "critical-hit.svg", "group": "Interface", "aliases": []},
+  {"name": "attributes", "code": "eb9a", "file": "attributes.svg", "group": "Interface", "aliases": []}
 ]

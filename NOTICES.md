@@ -8,4 +8,6 @@ The D4, D6, D8, D10, D12, D20 and D100 come from the local [Tabletop Gaming Icon
 
 The 26 icons in the Fantasy group (U+EB75 through U+EB8E) come from the VTT Fantasy Icons prototype. This edition scales the selected SVGs to the shared icon box and converts their even-odd fills to font contours.
 
+The Interface group (U+EB8F through U+EB9A) contains 12 new drawings for TomeVTT. Its Pathfinder action and reaction marks follow the action states in TomeVTT’s tracker.
+
 See [OFL.txt](OFL.txt) for the font licence.

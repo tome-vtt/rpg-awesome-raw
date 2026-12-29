@@ -19,7 +19,7 @@ ROOT = Path(__file__).resolve().parent
 FAMILY = 'RPG Awesome Tome'
 LICENSE = 'SIL Open Font License 1.1'
 CREDIT = 'Copyright (c) 2014, Daniela Howe and RPG Awesome contributors'
-VERSION = 'Version 1.101'
+VERSION = 'Version 1.102'
 
 
 def registry():
@@ -83,7 +83,7 @@ def make_font(items):
     builder.setupPost()
     builder.setupMaxp()
     builder.font['head'].created = builder.font['head'].modified = 3850070400
-    builder.font['head'].fontRevision = 1.101
+    builder.font['head'].fontRevision = 1.102
     stream = BytesIO()
     builder.save(stream)
     return stream.getvalue()
