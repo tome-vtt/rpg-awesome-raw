@@ -1,10 +1,3 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!-- Generator: Adobe Illustrator 17.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
-<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
-	 width="612px" height="612px" viewBox="0 0 612 612" enable-background="new 0 0 612 612" xml:space="preserve">
-<g transform="matrix(.91934,0,0,.91934,-53.25253,-63.80602)">
-	<path d="M83.291,228.523c138.146,0,143.746,1.867,143.746,1.867C405.211-59.18,546.273,334.821,564.559,477.36l-52.193,0.226
-		l102.106,178.24l98.052-177.693l-50.78-2.094C544.607,67.318,230.65,49.311,83.291,228.523L83.291,228.523z"/>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+  <path d="M20 268Q107 161 236 117Q341 82 449 103Q490 110 529 126Q566 142 601 163Q637 187 671 214Q799 327 865 484L886 535L922 643L1002 646L1003 648L847 932L844 932L681 648L682 645L762 645Q741 512 691 386Q664 316 623 252Q602 219 577 189Q558 168 535 151Q514 136 490 126Q421 99 362 142L341 160L298 208L252 275Q137 271 22 272L20 268Z"/>
 </svg>

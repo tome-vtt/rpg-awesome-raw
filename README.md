@@ -1,28 +1,33 @@
-Raw SVG icons for RPG-Awesome
-=============================
+# RPG Awesome · Tome artwork
 
-These are the raw SVG files used to generate new font files for [RPG Awesome](https://github.com/nagoshiashumari/Rpg-Awesome).
+The local review contains 495 updated silhouettes and 116 additions. The editable SVGs live in `Font`. The sibling [font package](https://github.com/tome-vtt/Rpg-Awesome) has the CSS, font files and interactive review.
 
+## Review or edit an icon
 
-# Adding New Icons
+Use the public name in `icons.json` to find the SVG. The registry retains the original filenames for mountains and perspective-dice-two. Each SVG has one filled compound path in a 1024-unit square. Expand strokes before export. Use opposite winding for holes, flatten transforms and keep the drawing inside the viewBox.
 
-First, add the new SVG file to `/Font`.
+The cleanup starts from the outlines in the released font. It normalizes the margins, simplifies crowded edges and removes tiny fragments. Redrawn entries have a fresh silhouette. Seven polyhedral dice use the Tabletop Gaming Icons artwork. See [credits](NOTICES.md).
 
-Next, use [IcoMoon](https://icomoon.io/app/) to import all of the SVG files located in `/Font`.
+## Compatibility
 
-Once imported, select all of your icons and proceed to the next section "Download". Set your preferences to the following:
+Keep existing names and codes fixed. The original glyphs occupy U+E900 through U+EAEE. The first additions start at U+EB00. Assign the next unused private code to each new glyph. An alias points to the same character. The old `ra-sword` alias still selects `ra-broadsword`.
 
-* Font Name: `rpgawesome-webfont`
-* Class Prefix: `ra-var-icon`
-* Include Metadata in Fonts: true
-* Generate Stylesheet Variables for: Sass
-* Metadata URL: `https://github.com/nagoshiashumari/Rpg-Awesome/`
-* Metadata License: `MIT`
+## Rebuild
 
-Without these changes, the font file will be rejected when issuing a pull request to RPG Awesome.
+Keep the two checkouts next to each other. Run these commands in this checkout with Python 3.13 and Node.js installed. The temporary tools stay outside both repositories.
 
-Once the Preferences are set, click Download. You will receive a ZIP file. In it, the important files you will need to copy over to the RPG Awesome repo are:
+```powershell
+$tools = Join-Path $env:TEMP 'tome-rpg-build'
+python -m venv "$tools/venv"
+$python = Join-Path $tools 'venv/Scripts/python.exe'
+& $python -m pip install -r requirements.txt
+npm install --prefix "$tools/sass" --no-save sass@1.108.2
+$env:NODE_PATH = Join-Path $tools 'sass/node_modules'
+& $python build_font.py
+node ../Rpg-Awesome/build-css.cjs
+& $python verify.py
+```
 
-* `zip/fonts` => `rpg-awesome/fonts`
+The builder reads only the registered SVGs. It regenerates TTF, WOFF, WOFF2, EOT, SVG, the Sass definitions and the demo registry. The verifier checks the original 496 selectors, glyph bounds, font formats and stylesheet mappings. Open `../Rpg-Awesome/demo/index.html` to inspect the rendered results.
 
-You will need to manually copy and paste the contents of `zip/variables.scss` into `rpg-awesome/scss/_variables.scss`, overwritting the old `ra-var-icon` variables.
+[Original source](https://github.com/nagoshiashumari/rpg-awesome-raw/tree/f1b1cee) · [Licence](LICENSE)
