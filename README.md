@@ -1,6 +1,6 @@
 # RPG Awesome · Tome artwork
 
-The local review contains 495 updated silhouettes and 116 additions. The editable SVGs live in `Font`. The sibling [font package](https://github.com/tome-vtt/Rpg-Awesome) has the CSS, font files and interactive review.
+The local review contains 495 updated silhouettes and 120 additions. The editable SVGs live in `Font`. The sibling [font package](https://github.com/tome-vtt/Rpg-Awesome) has the CSS, font files and interactive review.
 
 ## Review or edit an icon
 
